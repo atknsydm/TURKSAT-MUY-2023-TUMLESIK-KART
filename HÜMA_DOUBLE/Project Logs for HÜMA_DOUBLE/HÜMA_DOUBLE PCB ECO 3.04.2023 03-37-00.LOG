@@ -1,0 +1,18 @@
+Removed Pin From Net: NetName=GND Pin=*?-GND
+Removed Pin From Net: NetName=VCC Pin=*?-VCC
+Added Pin To Net: NetName=Net*?_SCL Pin=*-19
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? PLG
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? BUZZER
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component * ESP_REVIZED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component PROBE? RESISTOR
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210

@@ -1,0 +1,7 @@
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? PLG
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? BUZZER
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component * ESP_REVIZED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED5 LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component PROBE1 RESISTOR
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R3 1210
+Added Room: Name=HÜMA_DOUBLE

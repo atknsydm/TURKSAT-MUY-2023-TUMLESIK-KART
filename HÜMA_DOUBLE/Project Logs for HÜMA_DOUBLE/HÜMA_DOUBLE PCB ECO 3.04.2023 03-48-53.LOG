@@ -1,0 +1,39 @@
+Removed Pin From Net: NetName=Net*?_SCL Pin=*-19
+Added Component: Designator=*(TEENSY41)
+Added Pin To Net: NetName=Net*_2 Pin=*-2
+Added Pin To Net: NetName=Net*_3 Pin=*-3
+Added Pin To Net: NetName=Net*_4 Pin=*-4
+Added Pin To Net: NetName=Net*_5 Pin=*-5
+Added Pin To Net: NetName=Net*?_1 Pin=*-7
+Added Pin To Net: NetName=Net*_12 Pin=*-12
+Added Pin To Net: NetName=Net*_16 Pin=*-16
+Added Pin To Net: NetName=Net*_17 Pin=*-17
+Added Pin To Net: NetName=Net*?_SDA Pin=*-18
+Added Pin To Net: NetName=Net*?_SCL Pin=*-19
+Added Pin To Net: NetName=VCC Pin=*-19
+Added Pin To Net: NetName=Net*_20 Pin=*-20
+Added Pin To Net: NetName=Net*_21 Pin=*-21
+Added Pin To Net: NetName=Net*_27 Pin=*-34
+Added Pin To Net: NetName=Net*_28 Pin=*-35
+Added Pin To Net: NetName=Net*_39 Pin=*-39
+Added Pin To Net: NetName=Net*_40 Pin=*-40
+Added Pin To Net: NetName=Net*_41 Pin=*-41
+Added Pin To Net: NetName=GND Pin=*-GND2
+Added Pin To Net: NetName=Net*_GND4 Pin=*-GND4
+Added Pin To Net: NetName=Net*_VBAT Pin=*-VBAT
+Added Pin To Net: NetName=VCC Pin=*-VIN
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? BUZZER
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? PLG
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component * yeni teensy
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component PROBE? RESISTOR
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210

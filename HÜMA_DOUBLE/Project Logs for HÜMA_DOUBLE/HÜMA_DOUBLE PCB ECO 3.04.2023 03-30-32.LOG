@@ -1,0 +1,27 @@
+Added Component: Designator=*(ESP_REVÝZED)
+Added Pin To Net: NetName=GND Pin=*-14
+Added Pin To Net: NetName=Net*_15 Pin=*-15
+Added Pin To Net: NetName=Net*?_SCL Pin=*-19
+Added Pin To Net: NetName=VCC Pin=*-19
+Added Pin To Net: NetName=Net*_27 Pin=*-27
+Added Pin To Net: NetName=Net*_28 Pin=*-28
+Added Pin To Net: NetName=Net*_29 Pin=*-29
+Added Pin To Net: NetName=Net*_30 Pin=*-30
+Added Pin To Net: NetName=Net*_31 Pin=*-31
+Added Pin To Net: NetName=Net*_37 Pin=*-37
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? PLG
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? BUZZER
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component * yeni teensy
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component * ESP_REVIZED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component PROBE? RESISTOR
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210

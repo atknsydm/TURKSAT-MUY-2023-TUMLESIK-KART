@@ -1,0 +1,45 @@
+Change Component Designator: OldDesignator=LED_? NewDesignator=LED1
+Change Component Designator: OldDesignator=LED_? NewDesignator=LED2
+Change Component Designator: OldDesignator=LED_? NewDesignator=LED3
+Change Component Designator: OldDesignator=LED_? NewDesignator=LED4
+Change Component Designator: OldDesignator=LED_? NewDesignator=LED5
+Change Component Designator: OldDesignator=LED_? NewDesignator=LED6
+Change Component Designator: OldDesignator=PROBE? NewDesignator=PROBE1
+Change Component Designator: OldDesignator=PROBE? NewDesignator=PROBE2
+Change Component Designator: OldDesignator=R? NewDesignator=R1
+Change Component Designator: OldDesignator=R? NewDesignator=R2
+Change Component Designator: OldDesignator=R? NewDesignator=R3
+Change Component Designator: OldDesignator=R? NewDesignator=R4
+Change Component Designator: OldDesignator=R? NewDesignator=R8
+Change Component Designator: OldDesignator=R? NewDesignator=R9
+Change Net Name : Old Net Name=NetLED_?_2 New Net Name=NetLED6_2
+Added Pin To Net: NetName=NetLED1_2 Pin=LED1-2
+Added Pin To Net: NetName=NetLED1_2 Pin=R1-2
+Added Net: Name=NetLED1_2
+Added Pin To Net: NetName=NetLED2_2 Pin=LED2-2
+Added Pin To Net: NetName=NetLED2_2 Pin=R2-2
+Added Net: Name=NetLED2_2
+Added Pin To Net: NetName=NetLED3_2 Pin=LED3-2
+Added Pin To Net: NetName=NetLED3_2 Pin=R3-2
+Added Net: Name=NetLED3_2
+Added Pin To Net: NetName=NetLED4_2 Pin=LED4-2
+Added Pin To Net: NetName=NetLED4_2 Pin=R4-2
+Added Net: Name=NetLED4_2
+Added Pin To Net: NetName=NetLED5_2 Pin=LED5-2
+Added Pin To Net: NetName=NetLED5_2 Pin=R8-2
+Added Net: Name=NetLED5_2
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? PLG
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? BUZZER
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component * ESP_REVIZED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED1 LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED2 LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED3 LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED4 LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED6 LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component PROBE2 RESISTOR
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R1 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R2 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R4 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R8 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R9 1210
+Added Room: Name=HÜMA_DOUBLE

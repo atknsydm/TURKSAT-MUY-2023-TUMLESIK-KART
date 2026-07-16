@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [HÜMA_DOUBLE.PrjPcb]
+   Generated File[HÜMA_DOUBLE.TXT]
+   Generated File[HÜMA_DOUBLE.LDP]
+   Generated File[HÜMA_DOUBLE.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 02:25:10 On 7.05.2023

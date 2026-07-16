@@ -1,0 +1,422 @@
+*************************************************************
+FileName = HÜMA_DOUBLE.GBR
+AutoAperture = True
+*************************************************************
+Generating : Drill Drawing
+      File : HÜMA_DOUBLE.GD1
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+    Adding Drill Pair : Top Layer-Bottom Layer
+
+    Adding Layer      : Drill Drawing
+
+
+Used DCodes :
+    D10
+    D13
+    D45
+    D46
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : HÜMA_DOUBLE.GG1
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+    Adding Drill Pair : Top Layer-Bottom Layer
+
+    Adding Layer      : Drill Guide
+
+
+Used DCodes :
+    D10
+    D13
+    D45
+*************************************************************
+
+*************************************************************
+Generating : Top Paste
+      File : HÜMA_DOUBLE.GTP
+
+    Adding Layer      : Top Paste
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D10
+    D13
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Top Pad Master
+      File : HÜMA_DOUBLE.GPT
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Multi-Layer
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D10
+    D13
+    D14
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+*************************************************************
+
+*************************************************************
+Generating : Top Overlay
+      File : HÜMA_DOUBLE.GTO
+
+    Adding Layer      : Top Overlay
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D10
+    D11
+    D12
+    D13
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 15
+      File : HÜMA_DOUBLE.GM15
+
+    Adding Layer      : Mechanical 15
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D10
+    D13
+*************************************************************
+
+*************************************************************
+Generating : Route Tool Path
+      File : HÜMA_DOUBLE.GM4
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D10
+    D13
+*************************************************************
+
+*************************************************************
+Generating : Bottom 3D Body
+      File : HÜMA_DOUBLE.GM3
+
+    Adding Layer      : Bottom 3D Body
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D10
+    D13
+*************************************************************
+
+*************************************************************
+Generating : Top Layer
+      File : HÜMA_DOUBLE.GTL
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D10
+    D13
+    D14
+    D28
+    D29
+    D30
+    D31
+    D32
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+    D43
+    D44
+*************************************************************
+
+*************************************************************
+Generating : Bottom Layer
+      File : HÜMA_DOUBLE.GBL
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D10
+    D13
+    D28
+    D30
+    D31
+    D32
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+    D43
+    D44
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 1
+      File : HÜMA_DOUBLE.GM1
+
+    Adding Layer      : Mechanical 1
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D10
+    D13
+*************************************************************
+
+*************************************************************
+Generating : Top Solder
+      File : HÜMA_DOUBLE.GTS
+
+    Adding Layer      : Top Solder
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D10
+    D13
+    D15
+    D16
+    D17
+    D18
+    D19
+    D20
+    D21
+    D22
+    D23
+    D24
+    D25
+    D26
+    D27
+*************************************************************
+
+*************************************************************
+Generating : Top 3D Body
+      File : HÜMA_DOUBLE.GM2
+
+    Adding Layer      : Top 3D Body
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D10
+    D13
+*************************************************************
+
+*************************************************************
+Generating : Bottom Overlay
+      File : HÜMA_DOUBLE.GBO
+
+    Adding Layer      : Bottom Overlay
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D10
+    D11
+    D12
+    D13
+*************************************************************
+
+*************************************************************
+Generating : Bottom Pad Master
+      File : HÜMA_DOUBLE.GPB
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D10
+    D13
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+*************************************************************
+
+*************************************************************
+Generating : Bottom Solder
+      File : HÜMA_DOUBLE.GBS
+
+    Adding Layer      : Bottom Solder
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D10
+    D13
+    D16
+    D17
+    D18
+    D19
+    D20
+    D21
+    D22
+    D23
+    D24
+    D25
+    D26
+    D27
+*************************************************************
+
+*************************************************************
+Generating : Bottom Paste
+      File : HÜMA_DOUBLE.GBP
+
+    Adding Layer      : Bottom Paste
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D10
+    D13
+*************************************************************
+
+*************************************************************
+Generating : Keep-Out Layer
+      File : HÜMA_DOUBLE.GKO
+
+    Adding Layer      : Keep-Out Layer
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D10
+    D13
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 13
+      File : HÜMA_DOUBLE.GM13
+
+    Adding Layer      : Mechanical 13
+
+    Adding Layer      : Route Tool Path
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D10
+    D11
+    D13
+*************************************************************
+

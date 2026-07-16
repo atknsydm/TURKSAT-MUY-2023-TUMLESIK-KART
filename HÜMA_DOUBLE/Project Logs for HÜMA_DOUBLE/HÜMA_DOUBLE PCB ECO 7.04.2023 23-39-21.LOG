@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=Net*_27 Pin=*-34
+Removed Pin From Net: NetName=Net*_28 Pin=*-35
+Added Pin To Net: NetName=Net*_28 Pin=*-34
+Added Pin To Net: NetName=Net*_27 Pin=*-35
+Added Pin To Net: NetName=GND Pin=*?-GND
+Added Pin To Net: NetName=VCC Pin=*?-VCC
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? BUZZER
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? PLG
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component * ESP_REVIZED
+Added Room: Name=HÜMA_DOUBLE

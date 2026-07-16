@@ -1,0 +1,31 @@
+Added Component: Designator=R1(1012)
+Added Component: Designator=R2(1012)
+Added Component: Designator=R3(1012)
+Added Component: Designator=R4(1012)
+Added Component: Designator=R5(1012)
+Added Component: Designator=R6(1012)
+Added Component: Designator=R7(1012)
+Added Pin To Net: NetName=Net*_2 Pin=R1-1
+Added Pin To Net: NetName=NetLED6_2 Pin=R1-2
+Added Pin To Net: NetName=Net*_3 Pin=R2-1
+Added Pin To Net: NetName=NetLED5_2 Pin=R2-2
+Added Pin To Net: NetName=Net*_4 Pin=R3-1
+Added Pin To Net: NetName=NetLED4_2 Pin=R3-2
+Added Pin To Net: NetName=Net*_5 Pin=R4-1
+Added Pin To Net: NetName=NetLED3_2 Pin=R4-2
+Added Pin To Net: NetName=Net*_39 Pin=R5-1
+Added Pin To Net: NetName=NetLED2_2 Pin=R5-2
+Added Pin To Net: NetName=Net*_40 Pin=R6-1
+Added Pin To Net: NetName=NetLED1_2 Pin=R6-2
+Added Pin To Net: NetName=NetLED15_2 Pin=R7-1
+Added Pin To Net: NetName=Net*_15 Pin=R7-2
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? PLG
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? BUZZER
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component * ESP_REVIZED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R1 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R2 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R3 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R4 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R5 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R6 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R7 1210

@@ -1,0 +1,120 @@
+Added Component: Designator=*?(BUZZER)
+Added Component: Designator=*?(BMP380+BMX160)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DATASHEET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://wiki.dfrobot.com/Gravity%3A%20BMX160%2BBMP388%2010%20DOF%20Sensor%20SKU%3A%20SEN0252#target_7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DESÝGNER"; Value = "ATAKAN SAYDAM"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NAME"; Value = "BMP388+BMX160"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VOLTAGE"; Value = "3.3V"; VariantName = "[No Variations]"
+Added Component: Designator=*?(PLG)
+Added Component: Designator=?(XBEE_EXPORTER)
+Added Component: Designator=LED?(LED)
+Add component (AddParameter): Name = "LED"; Value = "LED"; VariantName = "[No Variations]"
+Added Component: Designator=LED_?(LED)
+Add component (AddParameter): Name = "LED"; Value = "LED"; VariantName = "[No Variations]"
+Added Component: Designator=LED_?(LED)
+Add component (AddParameter): Name = "LED"; Value = "LED"; VariantName = "[No Variations]"
+Added Component: Designator=LED_?(LED)
+Add component (AddParameter): Name = "LED"; Value = "LED"; VariantName = "[No Variations]"
+Added Component: Designator=LED_?(LED)
+Add component (AddParameter): Name = "LED"; Value = "LED"; VariantName = "[No Variations]"
+Added Component: Designator=LED_?(LED)
+Add component (AddParameter): Name = "LED"; Value = "LED"; VariantName = "[No Variations]"
+Added Component: Designator=LED_?(LED)
+Add component (AddParameter): Name = "LED"; Value = "LED"; VariantName = "[No Variations]"
+Added Component: Designator=NEO?(NEO_7M)
+Add component (AddParameter): Name = "BOUND"; Value = "9600"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MODEL ÝSMÝ"; Value = "NEO7M"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ÇALIÞMA GERÝLÝMÝ"; Value = "3.3V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ÇÝZEN"; Value = "ATAKAN SAYDAM"; VariantName = "[No Variations]"
+Added Component: Designator=PROBE?(RESISTOR)
+Added Component: Designator=PROBE?(RESISTOR)
+Added Component: Designator=R?(1012)
+Added Component: Designator=R?(1012)
+Added Component: Designator=R?(1012)
+Added Component: Designator=R?(1012)
+Added Component: Designator=R?(1012)
+Added Component: Designator=R?(1012)
+Added Component: Designator=R?(1012)
+Added Component: Designator=SD?(SD MODULE)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "REFERANCE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DESÝGNER"; Value = "ATAKAN SAYDAM"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NAME"; Value = "SDCARD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VOLTAGE"; Value = "5V"; VariantName = "[No Variations]"
+Added Component: Designator=SERVO_?(SERVO)
+Added Pin To Net: NetName=GND Pin=*?-2
+Added Pin To Net: NetName=GND Pin=*?-2
+Added Pin To Net: NetName=GND Pin=*?-GND
+Added Pin To Net: NetName=GND Pin=?-4
+Added Pin To Net: NetName=GND Pin=LED?-1
+Added Pin To Net: NetName=GND Pin=LED_?-1
+Added Pin To Net: NetName=GND Pin=LED_?-1
+Added Pin To Net: NetName=GND Pin=LED_?-1
+Added Pin To Net: NetName=GND Pin=LED_?-1
+Added Pin To Net: NetName=GND Pin=LED_?-1
+Added Pin To Net: NetName=GND Pin=LED_?-1
+Added Pin To Net: NetName=GND Pin=NEO?-1
+Added Pin To Net: NetName=GND Pin=PROBE?-2
+Added Pin To Net: NetName=GND Pin=SD?-GND
+Added Pin To Net: NetName=GND Pin=SERVO_?-3
+Added Net: Name=GND
+Added Pin To Net: NetName=Net*?_1 Pin=*?-1
+Added Net: Name=Net*?_1
+Added Pin To Net: NetName=Net*?_SCL Pin=*?-SCL
+Added Net: Name=Net*?_SCL
+Added Pin To Net: NetName=Net*?_SDA Pin=*?-SDA
+Added Net: Name=Net*?_SDA
+Added Pin To Net: NetName=Net*_2 Pin=R?-1
+Added Net: Name=Net*_2
+Added Pin To Net: NetName=Net*_3 Pin=R?-1
+Added Net: Name=Net*_3
+Added Pin To Net: NetName=Net*_4 Pin=R?-1
+Added Net: Name=Net*_4
+Added Pin To Net: NetName=Net*_5 Pin=R?-1
+Added Net: Name=Net*_5
+Added Pin To Net: NetName=Net*_12 Pin=SERVO_?-1
+Added Net: Name=Net*_12
+Added Pin To Net: NetName=Net*_15 Pin=R?-2
+Added Net: Name=Net*_15
+Added Pin To Net: NetName=Net*_16 Pin=NEO?-2
+Added Net: Name=Net*_16
+Added Pin To Net: NetName=Net*_17 Pin=NEO?-3
+Added Net: Name=Net*_17
+Added Pin To Net: NetName=Net*_20 Pin=?-3
+Added Net: Name=Net*_20
+Added Pin To Net: NetName=Net*_21 Pin=?-2
+Added Net: Name=Net*_21
+Added Net: Name=Net*_27
+Added Net: Name=Net*_28
+Added Pin To Net: NetName=Net*_29 Pin=SD?-CS
+Added Net: Name=Net*_29
+Added Pin To Net: NetName=Net*_30 Pin=SD?-SCK
+Added Net: Name=Net*_30
+Added Pin To Net: NetName=Net*_31 Pin=SD?-MISO
+Added Net: Name=Net*_31
+Added Pin To Net: NetName=Net*_37 Pin=SD?-MOSI
+Added Net: Name=Net*_37
+Added Pin To Net: NetName=Net*_39 Pin=R?-1
+Added Net: Name=Net*_39
+Added Pin To Net: NetName=Net*_40 Pin=R?-1
+Added Net: Name=Net*_40
+Added Pin To Net: NetName=Net*_41 Pin=PROBE?-1
+Added Pin To Net: NetName=Net*_41 Pin=PROBE?-2
+Added Net: Name=Net*_41
+Added Pin To Net: NetName=Net?_1 Pin=?-1
+Added Net: Name=Net?_1
+Added Pin To Net: NetName=NetLED?_2 Pin=LED?-2
+Added Pin To Net: NetName=NetLED?_2 Pin=R?-1
+Added Net: Name=NetLED?_2
+Added Pin To Net: NetName=NetLED_?_2 Pin=LED_?-2
+Added Pin To Net: NetName=NetLED_?_2 Pin=R?-2
+Added Net: Name=NetLED_?_2
+Added Pin To Net: NetName=VCC Pin=*?-1
+Added Pin To Net: NetName=VCC Pin=*?-VCC
+Added Pin To Net: NetName=VCC Pin=?-5
+Added Pin To Net: NetName=VCC Pin=NEO?-4
+Added Pin To Net: NetName=VCC Pin=SD?-VCC
+Added Pin To Net: NetName=VCC Pin=SERVO_?-2
+Added Net: Name=VCC
+Added Class: Name=HÜMA_DOUBLE
+Added Room: Name=HÜMA_DOUBLE

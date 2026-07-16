@@ -1,0 +1,22 @@
+Added Component: Designator=SAAT(RESISTOR)
+Added Pin To Net: NetName=Net*?_SCL Pin=*-19
+Added Pin To Net: NetName=Net*_GND4 Pin=SAAT-2
+Added Net: Name=Net*_GND4
+Added Pin To Net: NetName=Net*_VBAT Pin=SAAT-1
+Added Net: Name=Net*_VBAT
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? PLG
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? BUZZER
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component * ESP_REVIZED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component LED_? LED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component PROBE? RESISTOR
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component R? 1210
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component SAAT RESISTOR

@@ -1,0 +1,11 @@
+Added Component: Designator=?(XBEE_EXPORTER)
+Added Pin To Net: NetName=Net?_1 Pin=?-1
+Added Pin To Net: NetName=Net*_21 Pin=?-2
+Added Pin To Net: NetName=Net*_20 Pin=?-3
+Added Pin To Net: NetName=GND Pin=?-4
+Added Pin To Net: NetName=VCC Pin=?-5
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? PLG
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component *? BUZZER
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component * ESP_REVIZED
+Added Member To Class: ClassName=HÜMA_DOUBLE Member=Component ? XBEE_EXPORTER
+Added Room: Name=HÜMA_DOUBLE
